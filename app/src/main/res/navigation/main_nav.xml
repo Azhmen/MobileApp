@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home (single declaration) -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.balanceme.ui.home.HomeFragment"
+        android:label="Home">
+        <action android:id="@+id/action_home_to_mood" app:destination="@id/moodFragment" />
+        <action android:id="@+id/action_home_to_hydration" app:destination="@id/hydrationFragment" />
+        <action android:id="@+id/action_home_to_habits" app:destination="@id/habitList" />
+    </fragment>
+
+    <!-- Habits list -->
+    <fragment
+        android:id="@+id/habitList"
+        android:name="com.example.balanceme.ui.fragments.habitlist.HabitList"
+        android:label="habit lists"
+        tools:layout="@layout/fragment_habit_list2">
+        <action
+            android:id="@+id/action_habitList_to_updateHabitList"
+            app:destination="@id/updateHabitList" />
+        <action
+            android:id="@+id/action_habitList_to_createHabitList"
+            app:destination="@id/createHabitList" />
+    </fragment>
+
+    <!-- Create habit -->
+    <fragment
+        android:id="@+id/createHabitList"
+        android:name="com.example.balanceme.ui.fragments.createHabits.CreateHabitList"
+        android:label="create habit lists"
+        tools:layout="@layout/fragment_create_habit_list">
+        <action
+            android:id="@+id/action_createHabitList_to_habitList"
+            app:destination="@id/habitList" />
+    </fragment>
+
+    <!-- Update habit -->
+    <fragment
+        android:id="@+id/updateHabitList"
+        android:name="com.example.balanceme.ui.fragments.updatehabits.UpdateHabitList"
+        android:label="update habit lists"
+        tools:layout="@layout/fragment_update_habit_list2">
+        <argument
+            android:name="selectedHabit"
+            app:argType="com.example.balanceme.data.models.Habit" />
+        <action
+            android:id="@+id/action_updateHabitList_to_habitList"
+            app:destination="@id/habitList" />
+    </fragment>
+
+    <!-- Mood -->
+    <fragment
+        android:id="@+id/moodFragment"
+        android:name="com.example.balanceme.ui.mood.MoodFragment"
+        android:label="Mood Journal" />
+
+    <!-- Hydration -->
+    <fragment
+        android:id="@+id/hydrationFragment"
+        android:name="com.example.balanceme.ui.hydration.HydrationFragment"
+        android:label="Hydration" />
+
+</navigation>

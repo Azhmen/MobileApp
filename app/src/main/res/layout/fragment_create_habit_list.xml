@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FB"
+    tools:context=".ui.fragments.createHabits.CreateHabitList">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="@android:color/white"
+        android:elevation="2dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="New Habit"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222"/>
+    </LinearLayout>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Card: Title / Description -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_round"
+                android:elevation="2dp"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <EditText
+                    android:id="@+id/et_habitTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Habit title"
+                    android:textColor="#111"
+                    android:textSize="18sp"
+                    android:inputType="textCapSentences"
+                    android:background="@null"/>
+
+                <EditText
+                    android:id="@+id/et_habitDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="Short description"
+                    android:textColor="#333"
+                    android:textSize="15sp"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:minLines="2"
+                    android:background="@null"/>
+            </LinearLayout>
+
+            <!-- Card: Date & Time -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_round"
+                android:elevation="2dp"
+                android:padding="16dp">
+
+                <Button
+                    android:id="@+id/btn_pickDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/round_button"
+                    android:text="Pick a date"/>
+
+                <TextView
+                    android:id="@+id/tv_dateSelected"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Date: (not selected)"
+                    android:textColor="#666"/>
+
+                <Button
+                    android:id="@+id/btn_pickTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/round_button"
+                    android:text="Pick a time"/>
+
+                <TextView
+                    android:id="@+id/tv_timeSelected"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Time: (not selected)"
+                    android:textColor="#666"/>
+            </LinearLayout>
+
+            <!-- Create Button -->
+            <Button
+                android:id="@+id/btn_confirm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@color/purple"
+                android:text="Create Habit"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"/>
+
+            <!-- Card: Icon Selection -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_card_round"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Choose an icon"
+                    android:textColor="#222"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <GridLayout
+                    android:id="@+id/iconGrid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:alignmentMode="alignMargins"
+                    android:columnCount="4"
+                    android:useDefaultMargins="true">
+
+                    <ImageView
+                        android:id="@+id/icon_bath"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_circle"
+                        android:contentDescription="Bath"
+                        android:padding="12dp"
+                        android:src="@drawable/bath" />
+
+                    <ImageView
+                        android:id="@+id/icon_dance"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_circle"
+                        android:contentDescription="Dance"
+                        android:padding="12dp"
+                        android:src="@drawable/dance" />
+
+                    <ImageView
+                        android:id="@+id/icon_eat"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_circle"
+                        android:contentDescription="Eat"
+                        android:padding="12dp"
+                        android:src="@drawable/eat" />
+
+                    <ImageView
+                        android:id="@+id/icon_study"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_circle"
+                        android:contentDescription="Study"
+                        android:padding="12dp"
+                        android:src="@drawable/study" />
+                </GridLayout>
+
+                <TextView
+                    android:id="@+id/tv_iconChosen"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Selected: bath"
+                    android:textColor="#666"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

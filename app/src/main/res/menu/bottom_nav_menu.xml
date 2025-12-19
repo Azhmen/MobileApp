@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/outline_add_home_24"
+        android:title="Home" />
+    <item
+        android:id="@+id/habitList"
+        android:icon="@drawable/outline_add_notes_24"
+        android:title="Habits" />
+    <item
+        android:id="@+id/moodFragment"
+        android:icon="@drawable/dance"
+        android:title="Mood" />
+    <item
+        android:id="@+id/hydrationFragment"
+        android:icon="@drawable/ic_water_drop"
+        android:title="Hydration" />
+</menu>

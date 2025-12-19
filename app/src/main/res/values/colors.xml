@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple">#7F55B1</color>
+    <color name="lightpurple">#9B7EBD</color>
+    <color name="pink">#F49BAB</color>
+    <color name="lightpink">#FFE1E0</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+        <color name="purple_900">#3E1E68</color>
+        <color name="purple_700">#5D2F77</color>
+        <color name="pink_400">#E45A92</color>
+        <color name="peach_300">#FFACAC</color>
+        <color name="text_primary">#212121</color>
+        <color name="text_secondary">#6B6B6B</color>
+        <color name="dot_inactive">#DDDDDD</color>
+
+
+</resources>
